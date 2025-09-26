@@ -14,7 +14,7 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "git+"
+    "url": "https://github.com/piaollivier/parcial-uno-hibridas.git"
   },
   "devDependencies": {
     "nodemon": "3.1.10"
